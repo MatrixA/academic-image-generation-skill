@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Image Generation"
+  short_description: "Create, audit, and repair academic figures"
+  default_prompt: "Use $academic-image-generation to create or repair an academic figure against a target venue standard with Gemini critique."
